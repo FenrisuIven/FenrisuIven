@@ -12,10 +12,14 @@
 
 I build full-stack web apps from start to finish: real-time front ends in **React and Next.js**, and **NestJS / Node.js** back ends with **PostgreSQL**. I like taking a messy problem, such as live co-editing, scattered data or a hard-to-read public schedule, and turning it into a clean, type-safe product.
 
-- 💼 **Open to** full-stack, front-end and back-end developer roles: open to full-time, remote or hybrid (Prague, Czechia)
-- 🛠️ **Recently built** Inkmesh, a collaborative writing platform with microservices, WebSockets and OAuth2
-- 🤖 **Currently learning** robotics with ROS 2 and C++
-- 🌍 **Languages:** English, Ukrainian, Czech
+**🔭 Recently built** [Inkmes](https://github.com/FenrisuIven/client_inkmesh) — a real-time collaborative writing platform: NestJS API gateway with Auth0 and role-based access, six NestJS microservices with PostgreSQL + Drizzle, live co-editing and chat over Socket.IO, Next.js client.
+
+- 💼 **Experience:** About 6 months of commercial experience with API integrations (OAuth 2.0, LinkedIn, Meta Graph) and PostgreSQL data modelling.
+- 🎯 **Open to** full-time junior full-stack, backend or robotics / embedded roles in Prague (on-site or hybrid). No work permit needed.
+- 🛠️ **Technologies:** TypeScript · React · Next.js · NestJS · Node.js · PostgreSQL · Drizzle · Socket.IO · C# / .NET · Docker · GitHub Actions
+- 🤖 **Also building robotics projects** in C++: a ROS 2 + OpenCV line-follower robot in Gazebo and Arduino builds with sensors, servos and LCDs. Open to junior robotics / embedded roles too.
+- 🌍 **Languages:** English (C1) · Ukrainian (native) · Czech (learning)
+- 📫 **[mostova.alona.m@gmail.com](mailto:mostova.alona.m@gmail.com) · [linkedin.com/in/alona-mostova](https://www.linkedin.com/in/alona-mostova)**
 
 ## Tech stack
 
