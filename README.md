@@ -2,11 +2,8 @@
 <h3 align="center">Full-Stack Web Developer · TypeScript · React / Next.js · NestJS · PostgreSQL</h3>
 
 <p align="center">
-  <!-- TODO: replace the # with your links, or delete any you don't use -->
   <a href="https://linkedin.com/in/alona-mostova"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-000?logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:mostova.alona.m@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Resume-PDF-555" alt="Resume"></a>
 </p>
 
 ---
@@ -15,7 +12,7 @@
 
 I build full-stack web apps from start to finish: real-time front ends in **React and Next.js**, and **NestJS / Node.js** back ends with **PostgreSQL**. I like taking a messy problem, such as live co-editing, scattered data or a hard-to-read public schedule, and turning it into a clean, type-safe product.
 
-- 💼 **Open to** full-stack, front-end and back-end developer roles: part-time preferred, remote or hybrid (Prague, Czechia)
+- 💼 **Open to** full-stack, front-end and back-end developer roles: open to full-time, remote or hybrid (Prague, Czechia)
 - 🛠️ **Recently built** Inkmesh, a collaborative writing platform with microservices, WebSockets and OAuth2
 - 🤖 **Currently learning** robotics with ROS 2 and C++
 - 🌍 **Languages:** English, Ukrainian, Czech
